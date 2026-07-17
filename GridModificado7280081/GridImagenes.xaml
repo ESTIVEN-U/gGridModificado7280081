@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GridModificado7280081.GridImagenes"
+             Title="GridImagenes">
+
+    <VerticalStackLayout>
+
+        <Label Text="Ejemplo Grid con Imágenes"
+               FontAttributes="Bold"
+               FontSize="20"
+               HorizontalTextAlignment="Center"
+               Margin="0,10"/>
+
+        <Grid RowSpacing="6" ColumnSpacing="6" Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="150"/>
+                <RowDefinition Height="150"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <Image Source="fotoxd.png"
+                   Grid.Row="0" Grid.Column="0"
+                   Aspect="AspectFit"/>
+
+            <Image Source="faraon.png"
+                   Grid.Row="0" Grid.Column="1"
+                   Aspect="AspectFit"/>
+
+            <Image Source="lod.png"
+                   Grid.Row="1" Grid.Column="0"
+                   Aspect="AspectFit"/>
+
+            <Image Source="elbicho.png"
+                   Grid.Row="1" Grid.Column="1"
+                   Aspect="AspectFit"/>
+
+        </Grid>
+
+    </VerticalStackLayout>
+</ContentPage>
